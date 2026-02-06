@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Kingdom</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>⚔️ Code Kingdom</h1>
+      <p>
+        Every player is a ruler. Every solution is power. Every shared idea changes the world.
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Your Kingdom</h2>
+        <div class="stats-grid" id="kingdomStats"></div>
+        <div class="streak-box">
+          <strong>Defence Streak:</strong>
+          <span id="streakValue">0</span> days
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Battle Actions</h2>
+        <p class="subtext">Solve coding challenges to generate units for your next attack.</p>
+
+        <div class="actions">
+          <button data-action="easy">Solve Easy (+5 Soldiers)</button>
+          <button data-action="medium">Solve Medium (+2 Tanks)</button>
+          <button data-action="hard">Solve Hard (+1 Air Unit)</button>
+          <button data-action="explain">Explain Solution (+12 Morale, +10 Library)</button>
+          <button data-action="study">Study Session (+8 Walls, +1 Streak)</button>
+        </div>
+
+        <div class="army-block">
+          <h3>Attack Force</h3>
+          <ul>
+            <li>Soldiers: <span id="soldiers">0</span></li>
+            <li>Tanks: <span id="tanks">0</span></li>
+            <li>Air Units: <span id="air">0</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel enemy-panel">
+        <h2>Rival Kingdom</h2>
+        <div id="enemyStats" class="stats-grid"></div>
+        <button id="attackBtn" class="attack-btn">Launch Attack</button>
+        <button id="refreshEnemyBtn" class="ghost-btn">Scout New Rival</button>
+      </section>
+    </main>
+
+    <section class="panel log-panel">
+      <h2>Kingdom Chronicle</h2>
+      <p class="subtext">Track your rise and see how coding consistency wins wars.</p>
+      <ul id="battleLog"></ul>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
