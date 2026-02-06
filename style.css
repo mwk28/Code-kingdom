@@ -1,0 +1,134 @@
+:root {
+  --bg: #0b1020;
+  --panel: #131a30;
+  --accent: #5eead4;
+  --accent-2: #f59e0b;
+  --text: #e2e8f0;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #182340 0, var(--bg) 60%);
+  min-height: 100vh;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.hero p {
+  margin: 0.8rem auto 0;
+  max-width: 700px;
+  opacity: 0.9;
+}
+
+.layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  padding: 1rem;
+}
+
+.panel {
+  background: linear-gradient(180deg, #151d36 0, var(--panel) 100%);
+  border: 1px solid #27314f;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+}
+
+.stat {
+  border: 1px solid #2d3a60;
+  border-radius: 10px;
+  padding: 0.7rem;
+  background: #10172b;
+}
+
+.stat strong {
+  display: block;
+  color: var(--accent);
+}
+
+.subtext {
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+.actions {
+  display: grid;
+  gap: 0.6rem;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.actions button {
+  background: #1f2a48;
+  color: var(--text);
+  border: 1px solid #34456f;
+}
+
+.attack-btn {
+  width: 100%;
+  margin-top: 1rem;
+  background: var(--danger);
+  color: white;
+}
+
+.ghost-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+  background: transparent;
+  border: 1px solid #3d4a70;
+  color: var(--text);
+}
+
+.streak-box {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #33456b;
+  border-radius: 10px;
+  background: #0f1630;
+}
+
+.army-block ul,
+#battleLog {
+  padding-left: 1rem;
+}
+
+.log-panel {
+  margin: 0 1rem 1rem;
+}
+
+#battleLog li {
+  margin: 0.4rem 0;
+}
